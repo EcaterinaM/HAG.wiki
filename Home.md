@@ -1,1 +1,1 @@
-# Welcome to the HAG(HTTP Adventure Game) wiki!
+# Welcome to the HTTP Adventure Game wiki!
