@@ -1,4 +1,4 @@
-## Macariu Camelia
-## Manolache Ecaterina
+# Macariu Camelia
+# Manolache Ecaterina
 
-_Facultatea de informatica, Iasi_
+_Facultatea de informatica(FII), Iasi_
